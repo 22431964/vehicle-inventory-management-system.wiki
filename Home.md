@@ -45,3 +45,5 @@ The source code, test files and vehicle images are available in the GitHub repos
 
 **Conclusion:**
 This project demonstrates how Python can be used to develop a practical inventory management application. It combines a graphical interface with searching and sorting algorithms, a custom hash table and JSON storage to manage vehicle information.
+
+
